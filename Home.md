@@ -1,7 +1,7 @@
 # E-Store
 E-Store application for practicing full stack application development
 
-# Following architecture is planned
+# Libraries used to develop
 ## Frontend
   ExtJs 6.2 GPL (framework based on javascript), Html 5, javascript, CSS.
   If required I am planning to use other javascript library such as bootstrap.js etc.
